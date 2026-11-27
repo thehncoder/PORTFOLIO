@@ -141,11 +141,13 @@ h2.section-h span{color:var(--green);}
 .project-card:hover::before{height:100%;}
 .pc-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.5rem;}
 .pc-icon{font-size:2rem;}
-.pc-status{font-size:.58rem;font-weight:700;letter-spacing:.15em;color:var(--green);border:1px solid var(--green-border);padding:.25rem .7rem;border-radius:2px;text-transform:uppercase;background:rgba(0,255,135,0.06);}
+.pc-status{font-size:.58rem;font-weight:700;letter-spacing:.15em;color:var(--green);border:1px solid var(--green-border);padding:.25rem .7rem;border-radius:2px;text-transform:uppercase;background:rgba(0,255,135,0.06);text-decoration:none;display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;}
+.pc-status:hover{background:var(--green);color:var(--bg);border-color:var(--green);box-shadow:0 0 12px rgba(0,255,135,0.3);}
 .pc-name{font-size:1.2rem;font-weight:800;color:var(--white);letter-spacing:-.02em;margin-bottom:.8rem;}
 .pc-desc{font-size:.9rem;color:var(--grey);line-height:1.75;margin-bottom:1.5rem;}
 .pc-stack{display:flex;flex-wrap:wrap;gap:.4rem;}
-.pc-tag{font-size:.6rem;font-weight:600;letter-spacing:.08em;color:var(--grey);border:1px solid var(--border2);padding:.22rem .65rem;border-radius:2px;}
+.pc-tag{font-size:.6rem;font-weight:600;letter-spacing:.08em;color:var(--grey);border:1px solid var(--border2);padding:.22rem .65rem;border-radius:2px;transition:all .2s;}
+.pc-tag:hover{color:var(--green);border-color:var(--green-border);}
 
 /* ── ACHIEVEMENTS ── */
 .ach-layout{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
@@ -388,25 +390,100 @@ footer{padding:2rem 4rem;border-top:1px solid var(--border);display:flex;justify
   <h2 class="section-h r">Things I've <span>Built</span></h2>
   <div class="projects-layout">
     <div class="project-card r">
-      <div class="pc-header"><div class="pc-icon">🛡️</div></div>
+      <div class="pc-header">
+        <div class="pc-icon">⚔️</div>
+        <a href="https://github.com/thehncoder/Ai-powered-penetration-testing-orchestrator" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
+      <div class="pc-name">AI Penetration Testing Orchestrator</div>
+      <div class="pc-desc">Autonomous multi-agent VAPT pipeline featuring STRIDE threat surface modeling and dynamic exploit verification. Engineered with a Differential Oracle engine that eliminates SPA wildcard routing false positives and WAF reflections. Features FIRST CVSS v3.1 scoring, SHA-256 evidence integrity hashing, and automated remediation regression gating.</div>
+      <div class="pc-stack">
+        <span class="pc-tag">Autonomous VAPT</span>
+        <span class="pc-tag">Differential Oracle</span>
+        <span class="pc-tag">STRIDE</span>
+        <span class="pc-tag">FastAPI</span>
+        <span class="pc-tag">CVSS v3.1</span>
+        <span class="pc-tag">Python 3.12</span>
+      </div>
+    </div>
+    <div class="project-card r">
+      <div class="pc-header">
+        <div class="pc-icon">☁️</div>
+        <a href="https://github.com/thehncoder/cloud-threat-detection-engine" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
+      <div class="pc-name">Cloud Threat Detection Engine</div>
+      <div class="pc-desc">Hyper-scale cloud-native behavioral detection engine analyzing multi-host fleet telemetry (Sysmon EID 1/3/7 and Auditd). Uses unsupervised machine learning (IsolationForest) and Shannon entropy feature extraction to detect stealthy adversary execution, lateral movement, and token obfuscation, compiling telemetry into production Sigma rules and Microsoft Sentinel KQL.</div>
+      <div class="pc-stack">
+        <span class="pc-tag">Cloud Security</span>
+        <span class="pc-tag">IsolationForest ML</span>
+        <span class="pc-tag">Sigma Rules</span>
+        <span class="pc-tag">Sentinel KQL</span>
+        <span class="pc-tag">Shannon Entropy</span>
+        <span class="pc-tag">Sysmon / Auditd</span>
+      </div>
+    </div>
+    <div class="project-card r">
+      <div class="pc-header">
+        <div class="pc-icon">🔬</div>
+        <a href="https://github.com/thehncoder/malware-analysis-pipeline" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
+      <div class="pc-name">Automated Malware Analysis Pipeline</div>
+      <div class="pc-desc">Automated static and dynamic binary analysis framework for PE32/PE32+ executables. Inspects DOS/NT headers, measures section-level Shannon entropy to detect packed binaries (UPX, Themida), and flags high-risk API injection sequences in Import Address Tables (IAT). Automatically synthesizes production YARA detection rules and serializes threat indicators into STIX 2.1 bundles.</div>
+      <div class="pc-stack">
+        <span class="pc-tag">Reverse Engineering</span>
+        <span class="pc-tag">PE Header Analysis</span>
+        <span class="pc-tag">Entropy Analysis</span>
+        <span class="pc-tag">YARA Generation</span>
+        <span class="pc-tag">STIX 2.1</span>
+        <span class="pc-tag">pefile</span>
+      </div>
+    </div>
+    <div class="project-card r">
+      <div class="pc-header">
+        <div class="pc-icon">⚡</div>
+        <a href="https://github.com/thehncoder/codeeval-bench" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
+      <div class="pc-name">CodeEval-Bench</div>
+      <div class="pc-desc">Automated evaluation framework assessing LLM code generation and multi-step reasoning capabilities. Features isolated execution sandbox containers, differential verification oracles, and deterministic unit-test suites measuring execution pass rates, time complexity bounds, and edge-case resilience against standard coding benchmarks.</div>
+      <div class="pc-stack">
+        <span class="pc-tag">LLM Benchmarking</span>
+        <span class="pc-tag">Differential Oracle</span>
+        <span class="pc-tag">Sandbox Isolation</span>
+        <span class="pc-tag">Pytest</span>
+        <span class="pc-tag">Python 3.9+</span>
+      </div>
+    </div>
+    <div class="project-card r">
+      <div class="pc-header">
+        <div class="pc-icon">🛡️</div>
+        <a href="https://github.com/thehncoder/adversify-x-site" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
       <div class="pc-name">Adversify X</div>
       <div class="pc-desc">Chrome extension detecting and blocking malvertising, trackers, and cryptojackers in real-time using a dual-layer heuristic engine (network + DOM). 6 threat categories, 35+ detection patterns. Blocked 12 live threats on NDTV.com including Taboola malvertising — zero false positives on Netflix.</div>
       <div class="pc-stack"><span class="pc-tag">Chrome Extension</span><span class="pc-tag">JavaScript</span><span class="pc-tag">DOM Heuristics</span><span class="pc-tag">Network Layer</span></div>
     </div>
     <div class="project-card r">
-      <div class="pc-header"><div class="pc-icon">👻</div></div>
+      <div class="pc-header">
+        <div class="pc-icon">👻</div>
+        <span class="pc-status">Live Project</span>
+      </div>
       <div class="pc-name">GhostCall</div>
       <div class="pc-desc">Real-time anonymous voice calling web app using WebRTC, Socket.io and Node.js. Intelligent matchmaking + E2E encrypted audio. Deployed on a production server with a college user base. Analyzed attack vectors: IP leakage, socket flooding, MITM.</div>
       <div class="pc-stack"><span class="pc-tag">WebRTC</span><span class="pc-tag">Socket.io</span><span class="pc-tag">Node.js</span><span class="pc-tag">E2E Encryption</span></div>
     </div>
     <div class="project-card r">
-      <div class="pc-header"><div class="pc-icon">🔎</div></div>
+      <div class="pc-header">
+        <div class="pc-icon">🔎</div>
+        <a href="https://github.com/thehncoder/portscanner" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
       <div class="pc-name">PortScanner</div>
       <div class="pc-desc">TCP port scanner using Python's socket library to identify open ports on target systems. Enhancing with service fingerprinting and advanced scan modes for greater efficiency and accuracy.</div>
       <div class="pc-stack"><span class="pc-tag">Python</span><span class="pc-tag">Sockets</span><span class="pc-tag">TCP/IP</span></div>
     </div>
     <div class="project-card r">
-      <div class="pc-header"><div class="pc-icon">📋</div></div>
+      <div class="pc-header">
+        <div class="pc-icon">📋</div>
+        <a href="https://github.com/thehncoder/REAL-CYBERCRIME-REPORT" target="_blank" rel="noopener noreferrer" class="pc-status">GitHub ↗</a>
+      </div>
       <div class="pc-name">Real Cybercrime Report</div>
       <div class="pc-desc">Traced a live phishing scam impersonating a delivery agent. Used OSINT and IP logging to collect digital evidence. Authored a formal cybercrime incident report documenting methodology for academic and professional awareness.</div>
       <div class="pc-stack"><span class="pc-tag">OSINT</span><span class="pc-tag">IP Logging</span><span class="pc-tag">Forensics</span><span class="pc-tag">Reporting</span></div>
